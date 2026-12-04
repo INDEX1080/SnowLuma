@@ -106,5 +106,5 @@ SnowLuma is source-available for study and non-commercial self-hosting, but it i
 项目参考了 [LagrangeV2](https://github.com/LagrangeDev/LagrangeV2) 的协议定义与 [NapCatQQ](https://github.com/NapNeko/NapCatQQ) 的实现思路。
 
 <p align="center">
-  <a href="https://github.com/INDEX1080/SnowLuma/graphs/contributors"><img src="https://contrib.rocks/image?repo=INDEX1080/SnowLuma" alt="SnowLuma 贡献者" /></a>
+  <a href="https://github.com/SnowLuma/SnowLuma/graphs/contributors"><img src="https://contrib.rocks/image?repo=SnowLuma/SnowLuma" alt="SnowLuma 贡献者" /></a>
 </p>
